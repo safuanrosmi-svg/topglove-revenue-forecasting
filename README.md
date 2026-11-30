@@ -12,7 +12,7 @@ Forecasting Top Glove Corporation's (Bursa: 7113.KL) quarterly revenue with four
 | --- | --- |
 | ![Overview](screenshots/01_overview.png) | ![Model comparison](screenshots/02_model_comparison.png) |
 | **Overview**: revenue 2001–2026 with the Holt forecast | **Model comparison**: MAE, RMSE, MAPE for all 4 models |
-| ![Forecast vs actual](screenshots/03_forecast_vs_actual.png) | ![Risk view](screenshots/04_risk_view.png) |
+| ![Forecast vs actual](screenshots/03_forecast_vs_actual.png) | ![Risk view](screenshots/04_risk_overview.png) |
 | **Forecast vs actual**: each model against 2026 Q1–Q2 | **Risk view**: Monte Carlo P5 / P50 / P95 and a threshold slider |
 
 Open `TopGlove_Forecast_Dashboard.pbix` in Power BI Desktop, or see `TopGlove_Forecast_Dashboard.pdf`.
